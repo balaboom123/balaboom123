@@ -24,8 +24,8 @@
 ## GitHub Statistics
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/balaboom123/balaboom123/main/profile-summary-card-output/nord_dark/0-profile-details.svg" alt="Profile Details" height="140" />
-  <img src="https://github-readme-stats-balaboom123.vercel.app/api?username=balaboom123&show_icons=true&hide=contribs&card_width=500&cache_seconds=86400&theme=nord" alt="GitHub Stats" height="140" />
+  <img src="https://raw.githubusercontent.com/balaboom123/balaboom123/main/profile-summary-card-output/nord_dark/0-profile-details.svg" alt="Profile Details" width="53%" />
+  <img src="https://github-readme-stats-balaboom123.vercel.app/api?username=balaboom123&show_icons=true&hide=contribs&card_width=500&cache_seconds=86400&theme=nord" alt="GitHub Stats" width="45%" />
 </div>
 
 ---
@@ -43,18 +43,3 @@
 
 ### [<code>ICETA 2024  </code>](https://digital-library.theiet.org/doi/abs/10.1049/icp.2024.4141)&nbsp; [Two-step Authentication: Multi-biometric System Using Voice and Facial Recognition](https://github.com/NCUE-EE-AIAL/Two-step-Authentication-Multi-biometric-System)
 **First author.** A real-time two-step authentication system that combines VGG-16 face recognition with ResCNN voice verification. Published in the IET ICETA 2024 proceedings.
-
----
-
-## Projects
-
-<p align="center">
-  <a href="https://github.com/balaboom123/signdata-slt"><img src="https://github-readme-stats-balaboom123.vercel.app/api/pin/?username=balaboom123&repo=signdata-slt&theme=nord&show_owner=false&cache_seconds=86400&description_lines_count=3" width="47%" alt="signdata-slt"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/balaboom123/tw-exam"><img src="https://github-readme-stats-balaboom123.vercel.app/api/pin/?username=balaboom123&repo=tw-exam&theme=nord&show_owner=false&cache_seconds=86400&description_lines_count=3" width="47%" alt="tw-exam"/></a>
-</p>
-<br>
-
-<p align="center">
-  <a href="https://github.com/balaboom123/SEO-Content-Intelligence-Engine"><img src="https://github-readme-stats-balaboom123.vercel.app/api/pin/?username=balaboom123&repo=SEO-Content-Intelligence-Engine&theme=nord&show_owner=false&cache_seconds=86400&description_lines_count=3" width="47%" alt="SEO-Content-Intelligence-Engine"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/balaboom123/awesome-italian-brainrot"><img src="https://github-readme-stats-balaboom123.vercel.app/api/pin/?username=balaboom123&repo=awesome-italian-brainrot&theme=nord&show_owner=false&cache_seconds=86400&description_lines_count=3" width="47%" alt="awesome-italian-brainrot"/></a>
-</p>
